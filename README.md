@@ -15,7 +15,7 @@ This is a Streamlit web application for an Applicant Tracking System (ATS) Resum
 1. Clone the repository:
 
 ```
-git clone https://github.com/CloudDevOpsHub/Application-Tracking-System.git
+https://github.com/Omkarpharande/aws-gcp-ai-application-tracking-system.git
 ```
 
 Install the required dependencies:
